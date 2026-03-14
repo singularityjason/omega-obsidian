@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "omega-obsidian"
+version = "0.1.0"
+description = "Persistent semantic memory MCP server for Obsidian vaults. Powered by OMEGA."
+requires-python = ">=3.11"
+license = "Apache-2.0"
+readme = "README.md"
+authors = [
+    { name = "Kokyo Keisho Zaidan Stichting" },
+]
+keywords = ["mcp", "obsidian", "semantic-search", "embeddings", "memory", "ai-agent"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.optional-dependencies]
+omega = ["omega-memory"]
+
+[project.scripts]
+omega-obsidian = "omega_obsidian.server:main"
+
+[project.urls]
+Homepage = "https://github.com/omega-memory/omega-obsidian"
+Repository = "https://github.com/omega-memory/omega-obsidian"
+Issues = "https://github.com/omega-memory/omega-obsidian/issues"
